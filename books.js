@@ -953,4 +953,7 @@ const BOOKS = [
   { title: "일의 미래", author: "라이언 로슬란스키, 어니시 라만", publisher: "인플루엔셜", genres: [], published: 2026, readYear: 2026,
     cover: "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791168344389.jpg", isbn: "9791168344389",
     summary: "시작되고 4년여가 지난 오늘날, AI는 다양한 업무 환경에서 그 누구보다 ‘더 많이, 더 제대로, 더 빠르게’ 일하고 있다. 이로써 효율성이 성과의 기준이 되던 시대는 막을 내렸다. 그렇다면 일의 세계는 어떻게 변화할 것인가? 《일의 미래》는 세계 최대 비즈니스 플랫폼 링크드인의 방대한 데이터를 바탕으로 이 질문에 답한다. 13억 직장인과 7000만 기업의 구인·구직 및 경영 데이터를 면밀히 살핀 이 책은 AI 시대에 필수가 된 업무 기술, 관리자와 인사담당자", review: "", rating: null, quotes: [] },
+  { title: "Poor Charlie's Almanack", author: "Charles T Munger, Kaufman Peter D, Buffett Warren", publisher: "Stripe Press", genres: [], published: 2026, readYear: 2026,
+    cover: "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9781953953575.jpg", isbn: "9781953953575",
+    summary: "Farnam Street  \"Spend each day trying to be a little wiser than you were when you woke up,\" Charles T. Munger advises in Poor Charlie’s Almanack.  Originally published in 2005, this compendium of eleven talks delivered by the legendary Berkshire Hathaway vice-chairman", review: "", rating: null, quotes: [] },
 ];
