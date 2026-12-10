@@ -956,4 +956,7 @@ const BOOKS = [
   { title: "Poor Charlie's Almanack", author: "Charles T Munger, Kaufman Peter D, Buffett Warren", publisher: "Stripe Press", genres: [], published: 2026, readYear: 2026,
     cover: "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9781953953575.jpg", isbn: "9781953953575",
     summary: "Farnam Street  \"Spend each day trying to be a little wiser than you were when you woke up,\" Charles T. Munger advises in Poor Charlie’s Almanack.  Originally published in 2005, this compendium of eleven talks delivered by the legendary Berkshire Hathaway vice-chairman", review: "", rating: null, quotes: [] },
+  { title: "가재가 노래하는 곳", author: "델리아 오언스", publisher: "살림", genres: [], published: 2019, readYear: 2026,
+    cover: "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788952240569.jpg", isbn: "9788952240569",
+    summary: "평생 야생동물을 연구해온 생태학자 델리아 오언스가 일흔이 가까운 나이에 펴낸 첫 소설 『가재가 노래하는 곳』. 미국 남부의 노스캐롤라이나주 아우터뱅크스의 해안 습지를 배경으로 마을의 인기 스타 체이스 앤드루스의 살인사건과 문명의 수혜를 받지 못한 채, 습지에서 홀로 살아남은 여자아이 카야 클라크의 성장담을 한 줄기로 엮어낸 작품이다.  어느 가을 아침, 마을의 인기 스타 체이스 앤드루스가 노스캐롤라이나 해변의 습지에서 시체로 발견된다. 마을 주민들", review: "", rating: null, quotes: [] },
 ];
