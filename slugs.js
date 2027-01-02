@@ -1,6 +1,7 @@
 // build_notes.py가 만드는 파일 — 손으로 고치지 마세요.
 // 글 id → 글 페이지 주소(p/<슬러그>.html). 한 번 준 주소는 바뀌지 않습니다.
 const SLUGS = {
+  "mydpmohv": "a-lesson-on-elementary-worldly-wisdom",
   "mxtiqan5": "명상록-2",
   "mxmtw5ap": "명상록-1",
   "mxfndxez": "깨어날-시간",
